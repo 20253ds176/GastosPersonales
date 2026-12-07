@@ -1,0 +1,11 @@
+PROYECTO: MIS GASTOS
+
+1. Descomprime GastosPersonales.zip.
+2. Abre Android Studio y selecciona Open.
+3. Selecciona la carpeta GastosPersonales.
+4. En Settings > Build, Execution, Deployment > Build Tools > Gradle, selecciona Gradle JDK: Java 17.
+5. Sincroniza el proyecto y ejecuta en un emulador.
+
+La aplicación permite registrar ingresos y gastos, calcula el balance y conserva los movimientos en SQLite.
+Para generar un APK de prueba: Build > Build Bundle(s) / APK(s) > Build APK(s).
+Para Google Play se debe generar un AAB firmado desde Build > Generate Signed Bundle / APK.
